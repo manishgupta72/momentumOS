@@ -6,6 +6,7 @@ import com.manish.momentumOS.entity.CategoryEntity;
 import com.manish.momentumOS.exception.DuplicateResourceException;
 import com.manish.momentumOS.mapper.CategoryMapper;
 import com.manish.momentumOS.repository.CategoryRepository;
+import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -22,6 +23,7 @@ public class CategoryServiceImpl implements CategoryService{
     private final CategoryMapper categoryMapper;
 
     @Override
+    @Transactional
     public CategoryResponse createCategory(CategoryRequest request) {
         log.info("Creating category with name: {}",request.getName());
 
@@ -43,24 +45,26 @@ public class CategoryServiceImpl implements CategoryService{
     }
 
     @Override
+    @Transactional
     public CategoryResponse updateCategory(Long id, CategoryRequest request) {
 
-        log.info("Updating category with name: {}",request.getName());
+        log.info("Updating category with ID: {} , Name: {}",id,request.getName());
 
         CategoryEntity category = categoryRepository.findById(id)
                         .orElseThrow(()-> new RuntimeException("Category not found"));
 
         categoryMapper.updateEntity(request,category);
 
-        CategoryEntity updateCategory = categoryRepository.save(category);
+        CategoryEntity updatedCategory = categoryRepository.save(category);
 
         log.info("Category updated successfully");
 
-        return categoryMapper.toResponse(updateCategory);
+        return categoryMapper.toResponse(updatedCategory);
 
     }
 
     @Override
+    @Transactional
     public void deleteCategory(Long id) {
 
         log.info("Category deleted with ID: {}",id);
