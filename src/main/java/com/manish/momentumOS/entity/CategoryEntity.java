@@ -1,0 +1,38 @@
+package com.manish.momentumOS.entity;
+
+import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+import lombok.*;
+
+
+@NoArgsConstructor
+@AllArgsConstructor
+@Getter
+@Setter
+@Entity
+@Table(name="categories")
+public class CategoryEntity extends BaseEntity {
+
+
+
+    @NotBlank(message = "Category name is required")
+    @Size(max=100)
+    @Column(nullable = false,unique = true, length = 100)
+    private String name;
+
+    @Column(name = "description",length = 500)
+    private String description;
+
+    @Column(length = 30)
+    private String color;
+
+    @Column(length = 100)
+    private String icon;
+
+    @Column(nullable = false)
+    private Boolean status = true;
+
+
+
+}
