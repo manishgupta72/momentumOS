@@ -1,9 +1,10 @@
 package com.manish.momentumOS.controller;
 
+import com.manish.momentumOS.constants.ApiConstant;
 import com.manish.momentumOS.dto.request.CategoryRequest;
 import com.manish.momentumOS.dto.response.CategoryResponse;
 import com.manish.momentumOS.responses.ApiResponse;
-import com.manish.momentumOS.services.CategoryService;
+import com.manish.momentumOS.service.CategoryService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -13,7 +14,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/v1/categories")
+@RequestMapping(ApiConstant.CATEGORY)
 @RequiredArgsConstructor
 public class CategoryController {
 

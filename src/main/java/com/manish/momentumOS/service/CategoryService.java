@@ -1,4 +1,4 @@
-package com.manish.momentumOS.services;
+package com.manish.momentumOS.service;
 
 import com.manish.momentumOS.dto.request.CategoryRequest;
 import com.manish.momentumOS.dto.response.CategoryResponse;
