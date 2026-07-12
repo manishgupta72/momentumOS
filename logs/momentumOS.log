@@ -142,3 +142,214 @@
 2026-07-12 09:47:20 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-07-12 09:47:20 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
 2026-07-12 09:47:20 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-12 11:43:26 INFO  [main] c.m.momentumOS.MomentumOsApplication - Starting MomentumOsApplication using Java 17.0.16 with PID 25548 (C:\Java Projects\MomentumOS\target\classes started by Manish in C:\Java Projects\MomentumOS)
+2026-07-12 11:43:26 DEBUG [main] c.m.momentumOS.MomentumOsApplication - Running with Spring Boot v3.5.16, Spring v6.2.19
+2026-07-12 11:43:26 INFO  [main] c.m.momentumOS.MomentumOsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-12 11:43:27 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-12 11:43:27 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 114 ms. Found 2 JPA repository interfaces.
+2026-07-12 11:43:28 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-12 11:43:28 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-12 11:43:28 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-07-12 11:43:28 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-12 11:43:28 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2162 ms
+2026-07-12 11:43:28 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-12 11:43:28 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-07-12 11:43:28 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-12 11:43:29 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-12 11:43:29 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-12 11:43:29 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@d85b399
+2026-07-12 11:43:29 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-12 11:43:30 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.30
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-12 11:43:31 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-12 11:43:31 DEBUG [main] org.hibernate.SQL - 
+    [34malter[0m [34mtable[0m task 
+       modify [34mcolumn[0m priority enum ([36m'HIGH'[0m,[36m'LOW'[0m,[36m'MEDIUM'[0m,[36m'URGENT'[0m) [34mnot[0m [34mnull[0m
+2026-07-12 11:43:31 DEBUG [main] org.hibernate.SQL - 
+    [34malter[0m [34mtable[0m task 
+       modify [34mcolumn[0m status enum ([36m'CANCELLED'[0m,[36m'DONE'[0m,[36m'IN_PROGRESS'[0m,[36m'MISSED'[0m,[36m'TODO'[0m) [34mnot[0m [34mnull[0m
+2026-07-12 11:43:31 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-12 11:43:32 INFO  [main] o.s.v.b.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-07-12 11:43:32 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-12 11:43:32 INFO  [main] c.m.momentumOS.MomentumOsApplication - Started MomentumOsApplication in 7.368 seconds (process running for 8.809)
+2026-07-12 11:46:16 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-12 11:46:16 INFO  [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-12 11:46:16 INFO  [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-07-12 11:47:27 INFO  [http-nio-8080-exec-8] c.m.m.service.TaskServiceImpl - fetching  all task 
+2026-07-12 11:47:27 DEBUG [http-nio-8080-exec-8] org.hibernate.SQL - 
+    [34mselect[0m
+        te1_0.id,
+        te1_0.actual_hours,
+        te1_0.category_id,
+        te1_0.created_at,
+        te1_0.description,
+        te1_0.due_date,
+        te1_0.estimated_hours,
+        te1_0.notes,
+        te1_0.priority,
+        te1_0.status,
+        te1_0.title,
+        te1_0.updated_at 
+    [34mfrom[0m
+        task te1_0
+2026-07-12 11:47:27 DEBUG [http-nio-8080-exec-8] org.hibernate.SQL - 
+    [34mselect[0m
+        ce1_0.id,
+        ce1_0.color,
+        ce1_0.created_at,
+        ce1_0.description,
+        ce1_0.icon,
+        ce1_0.name,
+        ce1_0.status,
+        ce1_0.updated_at 
+    [34mfrom[0m
+        categories ce1_0 
+    [34mwhere[0m
+        ce1_0.id=?
+2026-07-12 11:47:27 TRACE [http-nio-8080-exec-8] org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [3]
+2026-07-12 11:49:18 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-12 11:49:18 INFO  [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-12 11:49:18 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-12 11:49:18 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-12 11:49:18 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-12 11:49:22 INFO  [main] c.m.momentumOS.MomentumOsApplication - Starting MomentumOsApplication using Java 17.0.16 with PID 12672 (C:\Java Projects\MomentumOS\target\classes started by Manish in C:\Java Projects\MomentumOS)
+2026-07-12 11:49:22 DEBUG [main] c.m.momentumOS.MomentumOsApplication - Running with Spring Boot v3.5.16, Spring v6.2.19
+2026-07-12 11:49:22 INFO  [main] c.m.momentumOS.MomentumOsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-12 11:49:23 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-12 11:49:23 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 124 ms. Found 2 JPA repository interfaces.
+2026-07-12 11:49:24 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-12 11:49:24 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-12 11:49:24 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-07-12 11:49:24 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-12 11:49:24 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2051 ms
+2026-07-12 11:49:24 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-12 11:49:24 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-07-12 11:49:25 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-12 11:49:25 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-12 11:49:25 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-12 11:49:25 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@d85b399
+2026-07-12 11:49:25 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-12 11:49:25 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.30
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-12 11:49:26 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-12 11:49:26 DEBUG [main] org.hibernate.SQL - 
+    [34malter[0m [34mtable[0m task 
+       modify [34mcolumn[0m priority enum ([36m'HIGH'[0m,[36m'LOW'[0m,[36m'MEDIUM'[0m,[36m'URGENT'[0m) [34mnot[0m [34mnull[0m
+2026-07-12 11:49:26 DEBUG [main] org.hibernate.SQL - 
+    [34malter[0m [34mtable[0m task 
+       modify [34mcolumn[0m status enum ([36m'CANCELLED'[0m,[36m'DONE'[0m,[36m'IN_PROGRESS'[0m,[36m'MISSED'[0m,[36m'TODO'[0m) [34mnot[0m [34mnull[0m
+2026-07-12 11:49:26 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-12 11:49:27 INFO  [main] o.s.v.b.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-07-12 11:49:27 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-12 11:49:27 INFO  [main] c.m.momentumOS.MomentumOsApplication - Started MomentumOsApplication in 6.0 seconds (process running for 6.542)
+2026-07-12 11:50:24 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-12 11:50:24 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-12 11:50:24 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-07-12 11:54:32 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-12 11:54:32 INFO  [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-12 11:54:32 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-12 11:54:32 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-12 11:54:32 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-12 11:54:38 INFO  [main] c.m.momentumOS.MomentumOsApplication - Starting MomentumOsApplication using Java 17.0.16 with PID 19976 (C:\Java Projects\MomentumOS\target\classes started by Manish in C:\Java Projects\MomentumOS)
+2026-07-12 11:54:38 DEBUG [main] c.m.momentumOS.MomentumOsApplication - Running with Spring Boot v3.5.16, Spring v6.2.19
+2026-07-12 11:54:38 INFO  [main] c.m.momentumOS.MomentumOsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-12 11:54:39 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-12 11:54:40 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 78 ms. Found 2 JPA repository interfaces.
+2026-07-12 11:54:40 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-12 11:54:40 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-12 11:54:40 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-07-12 11:54:40 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-12 11:54:40 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2174 ms
+2026-07-12 11:54:40 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-12 11:54:40 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-07-12 11:54:40 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-12 11:54:41 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-12 11:54:41 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-12 11:54:41 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1846ad0f
+2026-07-12 11:54:41 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-12 11:54:41 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.30
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-12 11:54:42 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-12 11:54:42 DEBUG [main] org.hibernate.SQL - 
+    [34malter[0m [34mtable[0m task 
+       modify [34mcolumn[0m priority enum ([36m'HIGH'[0m,[36m'LOW'[0m,[36m'MEDIUM'[0m,[36m'URGENT'[0m) [34mnot[0m [34mnull[0m
+2026-07-12 11:54:42 DEBUG [main] org.hibernate.SQL - 
+    [34malter[0m [34mtable[0m task 
+       modify [34mcolumn[0m status enum ([36m'CANCELLED'[0m,[36m'DONE'[0m,[36m'IN_PROGRESS'[0m,[36m'MISSED'[0m,[36m'TODO'[0m) [34mnot[0m [34mnull[0m
+2026-07-12 11:54:42 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-12 11:54:43 INFO  [main] o.s.v.b.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-07-12 11:54:43 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-12 11:54:43 INFO  [main] c.m.momentumOS.MomentumOsApplication - Started MomentumOsApplication in 5.807 seconds (process running for 6.333)
+2026-07-12 11:55:05 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-12 11:55:05 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-12 11:55:05 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2026-07-12 11:55:05 INFO  [http-nio-8080-exec-1] c.m.m.service.DashboardServiceImpl - Fetching dashboard summary
+2026-07-12 11:55:06 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    [34mselect[0m
+        count(te1_0.id) 
+    [34mfrom[0m
+        task te1_0 
+    [34mwhere[0m
+        te1_0.due_date=?
+2026-07-12 11:55:06 TRACE [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind - binding parameter (1:DATE) <- [2026-07-12]
+2026-07-12 11:55:06 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    [34mselect[0m
+        count(te1_0.id) 
+    [34mfrom[0m
+        task te1_0 
+    [34mwhere[0m
+        te1_0.due_date=? 
+        [34mand[0m te1_0.status=?
+2026-07-12 11:55:06 TRACE [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind - binding parameter (1:DATE) <- [2026-07-12]
+2026-07-12 11:55:06 TRACE [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind - binding parameter (2:ENUM) <- [DONE]
+2026-07-12 11:55:06 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    [34mselect[0m
+        count(te1_0.id) 
+    [34mfrom[0m
+        task te1_0 
+    [34mwhere[0m
+        te1_0.due_date=? 
+        [34mand[0m te1_0.status<>?
+2026-07-12 11:55:06 TRACE [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind - binding parameter (1:DATE) <- [2026-07-12]
+2026-07-12 11:55:06 TRACE [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind - binding parameter (2:ENUM) <- [DONE]
+2026-07-12 11:55:06 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    [34mselect[0m
+        count(te1_0.id) 
+    [34mfrom[0m
+        task te1_0 
+    [34mwhere[0m
+        te1_0.due_date=?
+2026-07-12 11:55:06 TRACE [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind - binding parameter (1:DATE) <- [2026-07-13]
+2026-07-12 11:55:06 DEBUG [http-nio-8080-exec-1] org.hibernate.SQL - 
+    [34mselect[0m
+        count(te1_0.id) 
+    [34mfrom[0m
+        task te1_0 
+    [34mwhere[0m
+        te1_0.due_date=? 
+        [34mand[0m te1_0.status<>?
+2026-07-12 11:55:06 TRACE [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind - binding parameter (1:DATE) <- [2026-07-11]
+2026-07-12 11:55:06 TRACE [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind - binding parameter (2:ENUM) <- [DONE]
+2026-07-12 12:01:52 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-12 12:01:52 INFO  [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-12 12:01:52 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-12 12:01:52 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-12 12:01:52 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

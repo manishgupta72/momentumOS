@@ -2,6 +2,7 @@ package com.manish.momentumOS.repository;
 
 import com.manish.momentumOS.config.TaskStatus;
 import com.manish.momentumOS.entity.TaskEntity;
+import org.springframework.cglib.core.Local;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
@@ -20,4 +21,10 @@ public interface TaskRepository extends JpaRepository<TaskEntity,Long> {
 //    FROM task
 //    WHERE due_date = ?
 //    AND status <> ?
+
+    long countByDueDate(LocalDate dueDate);
+
+    long countByDueDateAndStatus(LocalDate dueDate,TaskStatus status);
+
+    long countByDueDateAndStatusNot(LocalDate dueDate, TaskStatus status);
 }

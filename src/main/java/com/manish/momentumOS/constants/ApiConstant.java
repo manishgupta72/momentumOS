@@ -8,6 +8,8 @@ public final class ApiConstant {
 
     public static final String TASK = API_V1+"/task";
 
+    public static final String DASHBOARD = API_V1+"/dashboard";
+
     private ApiConstant(){
 
     }
