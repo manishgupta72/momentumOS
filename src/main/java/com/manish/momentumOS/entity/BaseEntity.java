@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 @MappedSuperclass
 @Getter
 @Setter
-abstract class BaseEntity {
+public abstract class BaseEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)  //auto increment in db
     private Long id;
@@ -22,16 +22,6 @@ abstract class BaseEntity {
 
     @UpdateTimestamp
     private LocalDateTime updatedAt;
-
-    @PrePersist
-    public void onCreate(){
-        this.createdAt=LocalDateTime.now();
-    }
-
-    @PreUpdate
-    public void onUpdate(){
-        this.updatedAt=LocalDateTime.now();
-    }
 
 
 }
