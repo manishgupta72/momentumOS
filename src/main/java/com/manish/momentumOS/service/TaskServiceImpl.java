@@ -1,6 +1,6 @@
 package com.manish.momentumOS.service;
 
-import com.manish.momentumOS.config.TaskStatus;
+import com.manish.momentumOS.enums.TaskStatus;
 import com.manish.momentumOS.dto.request.TaskRequest;
 import com.manish.momentumOS.dto.response.TaskResponse;
 import com.manish.momentumOS.entity.CategoryEntity;

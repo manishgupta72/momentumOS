@@ -4,7 +4,7 @@ package com.manish.momentumOS.controller;
 import com.manish.momentumOS.constants.ApiConstant;
 import com.manish.momentumOS.dto.request.TaskRequest;
 import com.manish.momentumOS.dto.response.TaskResponse;
-import com.manish.momentumOS.responses.ApiResponse;
+import com.manish.momentumOS.dto.response.ApiResponse;
 import com.manish.momentumOS.service.TaskService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

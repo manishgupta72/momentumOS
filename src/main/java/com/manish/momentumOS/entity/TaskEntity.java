@@ -1,7 +1,7 @@
 package com.manish.momentumOS.entity;
 
-import com.manish.momentumOS.config.TaskPriority;
-import com.manish.momentumOS.config.TaskStatus;
+import com.manish.momentumOS.enums.TaskPriority;
+import com.manish.momentumOS.enums.TaskStatus;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
@@ -29,7 +29,7 @@ public class TaskEntity extends  BaseEntity{
     @Column(length = 1000)
     private String description;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne(fetch = FetchType.LAZY )
     @JoinColumn(name = "category_id",nullable = false,foreignKey = @ForeignKey(name = "fk_task_category"))
     private CategoryEntity category;
 

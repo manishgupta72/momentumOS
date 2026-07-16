@@ -10,6 +10,8 @@ public final class ApiConstant {
 
     public static final String DASHBOARD = API_V1+"/dashboard";
 
+    public static final String USER = API_V1+"/users";
+
     private ApiConstant(){
 
     }

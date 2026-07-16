@@ -1,8 +1,7 @@
 package com.manish.momentumOS.dto.response;
 
-import com.manish.momentumOS.config.TaskPriority;
-import com.manish.momentumOS.config.TaskStatus;
-import com.manish.momentumOS.entity.CategoryEntity;
+import com.manish.momentumOS.enums.TaskPriority;
+import com.manish.momentumOS.enums.TaskStatus;
 import lombok.Builder;
 import lombok.Getter;
 

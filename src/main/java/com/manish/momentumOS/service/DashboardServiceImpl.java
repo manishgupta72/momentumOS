@@ -1,6 +1,7 @@
 package com.manish.momentumOS.service;
 
-import com.manish.momentumOS.config.TaskStatus;
+import com.manish.momentumOS.enums.TaskStatus;
+import com.manish.momentumOS.dto.response.CategoryStatisticsResponse;
 import com.manish.momentumOS.dto.response.DashboardSummaryResponse;
 import com.manish.momentumOS.repository.TaskRepository;
 import lombok.RequiredArgsConstructor;
@@ -8,6 +9,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor
@@ -49,5 +51,12 @@ public class DashboardServiceImpl implements DashboardService{
                 .completionPercentage(Math.round(completionPercentage*100.0)/100.0)
                 .build();
 
+    }
+
+    @Override
+    public List<CategoryStatisticsResponse> getCategoryStatistics() {
+
+        log.info("fetching category wise statistics");
+        return taskRepository.getCategoryStatistics();
     }
 }

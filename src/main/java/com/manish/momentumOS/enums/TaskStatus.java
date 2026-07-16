@@ -1,4 +1,4 @@
-package com.manish.momentumOS.config;
+package com.manish.momentumOS.enums;
 
 public enum TaskStatus {
 

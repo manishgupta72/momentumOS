@@ -1,9 +1,7 @@
 package com.manish.momentumOS.dto.request;
 
-import com.manish.momentumOS.config.TaskPriority;
-import com.manish.momentumOS.config.TaskStatus;
-import com.manish.momentumOS.entity.CategoryEntity;
-import jakarta.persistence.*;
+import com.manish.momentumOS.enums.TaskPriority;
+import com.manish.momentumOS.enums.TaskStatus;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;

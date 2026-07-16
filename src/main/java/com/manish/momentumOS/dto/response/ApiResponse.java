@@ -1,4 +1,4 @@
-package com.manish.momentumOS.responses;
+package com.manish.momentumOS.dto.response;
 
 import lombok.Builder;
 import lombok.Getter;
